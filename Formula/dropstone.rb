@@ -1,28 +1,28 @@
 class Dropstone < Formula
   desc "Dropstone CLI — agentic coding for your terminal"
   homepage "https://dropstone.io"
-  version "1.0.67"
+  version "1.0.68"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://download.dropstone.io/v1.0.67/dropstone-darwin-arm64.zip"
-      sha256 "7b8cdf2523fb845abdfc6ede1d0ce102cd99652162755b8a7f1c241b589b1d28"
+      url "https://download.dropstone.io/v1.0.68/dropstone-darwin-arm64.zip"
+      sha256 "e86de4035598809a43e78fc985876357ab92e8127a696ac1111e56ad0e7a7b37"
     end
     on_intel do
-      url "https://download.dropstone.io/v1.0.67/dropstone-darwin-x64.zip"
-      sha256 "503e04f257f9c258efd3dfbe61ac5511e0fc18181a4bca21bba8c58e38f7c257"
+      url "https://download.dropstone.io/v1.0.68/dropstone-darwin-x64.zip"
+      sha256 "447b6becf8d19e3f72558b580500038a75f6d6db771479b11f12e3ef4d6ee9b5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://download.dropstone.io/v1.0.67/dropstone-linux-arm64.tar.gz"
-      sha256 "466bdca1e192a9338a49585a7556298c8ea91ce266995cea6225b6705c564159"
+      url "https://download.dropstone.io/v1.0.68/dropstone-linux-arm64.tar.gz"
+      sha256 "50838a4e4ede3df536bb4d9a6050255fc1210a5548e7d8d75ffdf204c07b2fd8"
     end
     on_intel do
-      url "https://download.dropstone.io/v1.0.67/dropstone-linux-x64.tar.gz"
-      sha256 "cd40fe3cd84ae83dc9e910124693d653f2e68552bb95dd4988dac5d2e14d9625"
+      url "https://download.dropstone.io/v1.0.68/dropstone-linux-x64.tar.gz"
+      sha256 "9d7b9cf74299cca0956e71702c95480ed0bff40052071e6d4079bf0612265696"
     end
   end
 
